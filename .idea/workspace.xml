@@ -18,7 +18,7 @@
     </persistenceIdMap>
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="775" />
+    <option name="cachedIndexableFilesCount" value="1101" />
   </component>
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
@@ -228,6 +228,14 @@
       <workItem from="1792459490151" duration="1093000" />
       <workItem from="1794066388516" duration="2440000" />
       <workItem from="1794101925897" duration="12882000" />
+      <workItem from="1794187005116" duration="35000" />
+      <workItem from="1794192592572" duration="19000" />
+      <workItem from="1794237912968" duration="10000" />
+      <workItem from="1795007304343" duration="29000" />
+      <workItem from="1795832710185" duration="661000" />
+      <workItem from="1796001261592" duration="34000" />
+      <workItem from="1796086321879" duration="6000" />
+      <workItem from="1796173131199" duration="3000" />
     </task>
     <task id="LOCAL-00001" summary="feat: new post">
       <option name="closed" value="true" />
